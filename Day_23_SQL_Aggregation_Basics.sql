@@ -1,0 +1,12 @@
+use day_21_sql;
+select * from retail_orders;
+select count(*) as total_orders from retail_orders;
+select sum(quantity) as total_quantity from retail_orders;
+select avg(unit_price) as average_price from retail_orders;
+select min(unit_price) as minimum_price from retail_orders;
+select max(unit_price) as maximum_price from retail_orders;
+select city,count(*) as total_orders from retail_orders group by city;
+select category , sum(quantity) as total_quantity from retail_orders group by category;
+select category, avg(unit_price) as average_price from retail_orders group by category;
+select category, min(unit_price) as minimum_price , max(unit_price) as maximum_price from retail_orders group by category;
+select category,count(*) as total_orders , avg(unit_price) as average_price , sum(quantity) as total_quantity , min(unit_price) as minimum_price ,max(unit_price) as maximum_price from retail_orders group by category;
